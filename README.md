@@ -1,5 +1,12 @@
 # myEnedis
 
+> **Copie modifiée** de [pochat-remi/apiEnedis](https://github.com/pochat-remi/apiEnedis) 3.2.6 :
+>
+> - Une seule mise à jour par jour auprès d'Enedis, réussie ou non.
+> - Toutes les données sont gardées dans `config/myenedis` : un redémarrage les relit sans aucun appel.
+> - Une donnée refusée garde sa dernière valeur et n'arrête plus les suivantes.
+> - La semaine 53 et le 29 février ne bloquent plus la mise à jour.
+
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
 
 Intégration Home Assistant qui récupère les données de votre compteur Linky

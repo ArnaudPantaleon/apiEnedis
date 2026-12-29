@@ -2,10 +2,10 @@
   "domain": "myenedis",
   "name": "myEnedis (Linky via MyElectricalData ou Enedis)",
   "documentation": "https://github.com/pochat-remi/apiEnedis/",
-  "issue_tracker": "https://github.com/pochat-remi/apiEnedis/issues",
+  "issue_tracker": "https://github.com/ArnaudPantaleon/apiEnedis/issues",
   "iot_class": "cloud_polling",
   "config_flow": true,
-  "version": "3.2.6",
+  "version": "3.2.6.1",
   "requirements": [
     "packaging>=20.8"
   ],
